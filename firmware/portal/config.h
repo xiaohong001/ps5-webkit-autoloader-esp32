@@ -4,8 +4,8 @@
 #define USB_DEBUG 0
 #endif
 
-#define PORTAL_AP_SSID "ESP32_PORTAL"
-#define PORTAL_AP_PASSWORD "12345678"
+#define PORTAL_AP_SSID "HOME_WIFI"
+#define PORTAL_AP_PASSWORD "home24568"
 #define PORTAL_REDIRECT_URL "http://192.168.4.1/"
 #define PORTAL_PAYLOAD_MIRROR_PREFIX "/ps5-payloads-mirror/"
 #define PORTAL_PAYLOAD_LOCAL_PREFIX "/pldmrr/"
